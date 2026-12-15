@@ -1,0 +1,66 @@
+
+/* Main input box */
+.input-box {
+    display: flex;
+    /* width: 100%; */
+    background-color: white;
+    padding: 0.70rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+}
+
+/* Amount section */
+.amount-section {
+    width: 50%;
+}
+
+/* Common label styling */
+.input-label {
+    display: inline-block;
+    color: rgba(0, 0, 0, 0.4);
+    margin-bottom: 0.5rem;
+}
+
+/* Amount input */
+.amount-input {
+    width: 100%;
+    background-color: transparent;
+    padding: 0.375rem 0;
+    outline: none;
+    border: none;
+    font-size: 1rem;
+}
+
+/* Currency section */
+.currency-section {
+    width: 50%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    text-align: right;
+}
+
+/* Currency label */
+.currency-label {
+    width: 100%;
+    color: rgba(0, 0, 0, 0.4);
+    margin-bottom: 0.5rem;
+}
+
+/* Currency dropdown */
+.currency-select {
+    background-color: #f3f4f6;
+    border-radius: 0.5rem;
+    padding: 0.25rem;
+    cursor: pointer;
+    outline: none;
+    border: none;
+    font-size: 0.875rem;
+}
+
+/* Disabled inputs */
+.amount-input:disabled,
+.currency-select:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}

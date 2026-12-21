@@ -20,7 +20,7 @@ A responsive currency converter application built with React.js that allows user
 - Exchange Rate API
 - Vite
 
-Live Demo:currency-convertor-nbuo.vercel.app
+Live Demo:https://currency-convertor-nbuo.vercel.app/
 
 Source Code:https://github.com/tanisk23/Currency-Convertor
 
